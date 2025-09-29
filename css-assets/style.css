@@ -57,9 +57,19 @@ main img {
     max-width: 100%;
 }
 
-image{
-    max-width
+
+#Image {
+  background-image: linear-gradient(to right, rgba(17, 206, 33, 0.178) , rgba(255, 255, 0, 0.5));
+
+  border-radius: 100%;
+  padding:   
 }
+#Image img{
+background-color: #006400;
+width: 80%;
+border-radius: 100%;
+}
+
 
 /* DONATION BUTTON */
 .donate-btn {
